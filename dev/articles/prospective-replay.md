@@ -145,7 +145,7 @@ system.time(runs <- list(
                 one_shot  = one_shot(br))
 ))
 #>    user  system elapsed 
-#>   2.316   0.031   2.347
+#>   2.424   0.032   2.457
 ```
 
 ``` r
